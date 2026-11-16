@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-09",
-  "title": "The Apocalypse Draws Near",
+  "date": "2026-11-16",
+  "title": "Slow and Steady",
   "friendlyGhost": false,
-  "ghostSpeed": 1.5,
-  "evidenceGiven": 0,
-  "mapSize": "medium",
+  "ghostSpeed": 0.5,
+  "evidenceGiven": 3,
+  "mapSize": "small",
   "huntDuration": "high"
 }
