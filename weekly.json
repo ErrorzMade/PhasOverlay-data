@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-16",
-  "title": "Slow and Steady",
+  "date": "2026-11-23",
+  "title": "Paranormal Paparazzi",
   "friendlyGhost": false,
-  "ghostSpeed": 0.5,
+  "ghostSpeed": 1,
   "evidenceGiven": 3,
-  "mapSize": "small",
-  "huntDuration": "high"
+  "mapSize": "medium",
+  "huntDuration": "medium"
 }
