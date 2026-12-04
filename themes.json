@@ -1,4 +1,57 @@
 {
   "schemaVersion": 1,
-  "themes": {}
+  "themes": {
+    "holiday2026": {
+      "name": "Holiday 2026",
+      "group": "events",
+      "colors": {
+        "accent": "#F0C978",
+        "stripe": [
+          "#9B1C2C",
+          "#F0C978",
+          "#9B1C2C",
+          "#F0C978",
+          "#9B1C2C"
+        ],
+        "background": "#09120E",
+        "panel": "#0F1C16",
+        "border": "#24332B",
+        "text": "#FFF8E8",
+        "textDim": "#AFB5A6"
+      },
+      "gradients": {
+        "windowBackground": [
+          "#F2173F35",
+          "#F209120E",
+          "#F2071510"
+        ],
+        "panelBackground": [
+          "#FF173F35",
+          "#FF09120E",
+          "#FF0A1812"
+        ],
+        "accentFill": [
+          "#FFD49B4A",
+          "#FFF0C978",
+          "#FFFFF0CF"
+        ],
+        "outline": [
+          "#FF6E1520",
+          "#FF9B1C2C",
+          "#FFF0C978",
+          "#FF9B1C2C",
+          "#FF6E1520"
+        ],
+        "divider": [
+          "#009B1C2C",
+          "#99F0C978",
+          "#009B1C2C"
+        ],
+        "headline": [
+          "#FFFFF8E8",
+          "#FFF0C978"
+        ]
+      }
+    }
+  }
 }
