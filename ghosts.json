@@ -1,6 +1,63 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-05",
+  "checks": [
+    {
+      "id": "salt-stepped",
+      "group": "Set Up",
+      "question": "Did it step in salt?"
+    },
+    {
+      "id": "fire-lit",
+      "group": "Set Up",
+      "question": "Did it light a fire?"
+    },
+    {
+      "id": "ghost-female",
+      "group": "Watch For",
+      "question": "Is the ghost female?"
+    },
+    {
+      "id": "light-on",
+      "group": "Watch For",
+      "question": "Did it turn a light on?"
+    },
+    {
+      "id": "breaker-off",
+      "group": "Watch For",
+      "question": "Did it turn the breaker off?"
+    },
+    {
+      "id": "breaker-on",
+      "group": "Watch For",
+      "question": "Did it turn the breaker on?"
+    },
+    {
+      "id": "door-part-way",
+      "group": "Watch For",
+      "question": "Did a door stop part way?"
+    },
+    {
+      "id": "ghost-mist",
+      "group": "Watch For",
+      "question": "Did you get a ghost mist event?"
+    },
+    {
+      "id": "los-speedup",
+      "group": "During A Hunt",
+      "question": "Did it speed up when it saw you?"
+    },
+    {
+      "id": "hunt-ended-hiding",
+      "group": "During A Hunt",
+      "question": "Did the hunt end when it entered your hiding spot?"
+    },
+    {
+      "id": "smudge-hunt",
+      "group": "After A Smudge",
+      "question": "Did it hunt within 3 minutes of a smudge?"
+    }
+  ],
   "ghosts": [
     {
       "name": "Aswang",
@@ -37,7 +94,10 @@
           "prefix": "Tell (Definitive): ",
           "text": "If the ghost moves through salt or a motion sensor during the grace period before the ghost is actually visible, it's an Aswang."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no"
+      }
     },
     {
       "name": "Banshee",
@@ -71,7 +131,12 @@
           "prefix": "Tell (Definitive): ",
           "text": "If it is targeting everyone during a hunt, it is not a Banshee."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "ghost-female": "no",
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Dayan",
@@ -101,7 +166,11 @@
           "prefix": "Tell (Behavior): ",
           "text": "If it changes speeds depending on whether you move or stay still, it is likely a Dayan. Stand still to see if it is slow, then move to see if it speeds up."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "ghost-female": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Deildegast",
@@ -135,7 +204,11 @@
           "prefix": "Tell (Definitive): ",
           "text": "If it clearly speeds up with line-of-sight, it is not a Deildegast."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "yes",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Demon",
@@ -164,7 +237,11 @@
           "prefix": "Tell (Definitive): ",
           "text": "If it hunts above 80% sanity (and 3 candles were not just blown out), it is a Demon."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Deogen",
@@ -202,7 +279,10 @@
           "prefix": "Tell (Definitive): ",
           "text": "If you get heavy breathing through the Spirit Box, it is a Deogen."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Gallu",
@@ -239,7 +319,11 @@
           "conditionGhost": "Wraith",
           "textIfConditionValid": "If it ignored salt during a hunt, check if it's a Wraith. If Wraith is ruled out, it is a Gallu."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Goryo",
@@ -272,7 +356,11 @@
           "prefix": "Tell (Definitive): ",
           "text": "If D.O.T.S shows up without a video camera, it is not a Goryo."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Hantu",
@@ -317,7 +405,12 @@
           "prefix": "Tell (Definitive): ",
           "text": "If it clearly has line-of-sight speedup, it is not a Hantu."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "breaker-on": "yes",
+        "los-speedup": "yes",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Jinn",
@@ -345,7 +438,12 @@
           "prefix": "Tell (Definitive): ",
           "text": "If it turned the breaker off, it is not a Jinn."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "breaker-off": "yes",
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Kormos",
@@ -380,7 +478,11 @@
           "prefix": "Tell (Definitive): ",
           "text": "If it ignores you when you stand still but comes to you when you walk or run, it is a Kormos."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "ghost-mist": "yes",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Mare",
@@ -413,7 +515,12 @@
           "prefix": "Tell (Behavior): ",
           "text": "If it instantly turns a light OFF after you turn it on, it may be a Mare. Repeat the test."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "light-on": "yes",
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Moroi",
@@ -453,7 +560,11 @@
           "prefix": "Tell (Definitive): ",
           "text": "If it gets faster as your team sanity drops, it is a Moroi."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Myling",
@@ -485,7 +596,11 @@
           "prefix": "Tell (Definitive): ",
           "text": "If the ghost makes two paranormal sounds through the Parabolic Microphone or Sound Recorder within 80s of each other, it is a Myling."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Obake",
@@ -524,7 +639,11 @@
           "text": "Can leave a special 6 fingered fingerprint."
         }
       ],
-      "hideBehaviorScroll": true
+      "hideBehaviorScroll": true,
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Obambo",
@@ -558,7 +677,11 @@
           "prefix": "Tell (Definitive): ",
           "text": "If the ghost during a hunt changes from 1.96m/s to 1.45m/s or the other way around, it is an Obambo."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Oni",
@@ -590,7 +713,12 @@
           "prefix": "Tell (Definitive): ",
           "text": "If you get a Ghost Mist event, it is not an Oni."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "ghost-mist": "yes",
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Onryo",
@@ -630,7 +758,12 @@
           "text": "If you place a candle on top of a tier 1 or 2 Crucifix and it burns the Crucifix while the candle remains lit, it is not an Onryo."
         }
       ],
-      "hideBehaviorScroll": true
+      "hideBehaviorScroll": true,
+      "ruledOutBy": {
+        "fire-lit": "yes",
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Phantom",
@@ -662,7 +795,11 @@
           "prefix": "Tell (Definitive): ",
           "text": "During a hunt, if the ghost is basically invisible during the hunt, it is a Phantom."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Poltergeist",
@@ -694,7 +831,11 @@
           "prefix": "Tell (Definitive): ",
           "text": "Place a bunch of items close together in the ghost rooms, if it throws multiple items or all at the same time, it is a Poltergeist."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Raiju",
@@ -728,7 +869,11 @@
           "prefix": "Tell (Behavior): ",
           "text": "If the ghost has a bass boosted heart beat, it is likely a Raiju."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Revenant",
@@ -762,7 +907,10 @@
           "prefix": "Tell (Definitive): ",
           "text": "During a hunt, hide out of sight from the ghost. Then, when within range, press the radio button to attract the ghost. If it speeds up from a 0.4m/s to 3m/s instantly, it is a Revenant."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Shade",
@@ -798,7 +946,11 @@
           "prefix": "Tell (Definitive): ",
           "text": "If the ghost does any interaction or event resulting in EMF 2, 3 or 4 in the same room as a player, it is not a Shade."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Spirit",
@@ -825,7 +977,12 @@
           "prefix": "Tell (Definitive): ",
           "text": "If you Smudge the ghost and it hunts before 3 minutes, it is not a Spirit."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes",
+        "smudge-hunt": "yes"
+      }
     },
     {
       "name": "Thaye",
@@ -866,7 +1023,11 @@
           "prefix": "Tell (Definitive): ",
           "text": "If it has LOS speedup during a hunt, it is not a Thaye."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "yes",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "The Mimic",
@@ -937,7 +1098,11 @@
           "prefix": "Tell (Behavior): ",
           "text": "If the ghost alters between 1.5m/s and 1.9m/s, it is likely The Twins (the Obambo has very similar speeds, check your Obambo timer)."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Wraith",
@@ -969,7 +1134,12 @@
           "prefix": "Tell (Definitive): ",
           "text": "If during a hunt or event you see the ghost walk through Salt without disturbing it, it is a Wraith (watch out for enraged Gallu)."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "salt-stepped": "yes",
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Yokai",
@@ -998,7 +1168,11 @@
           "prefix": "Tell (Definitive): ",
           "text": "If during the hunt, the ghost appears to be deaf and doesn't come to you when you speak or press the radio button when within the usual detection range, it is a Yokai."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     },
     {
       "name": "Yurei",
@@ -1030,7 +1204,12 @@
           "prefix": "Tell (Definitive): ",
           "text": "If you Smudge the ghost and it triggers a motion sensor or steps in Salt outside of the ghost room before 90s passes, it is not a Yurei."
         }
-      ]
+      ],
+      "ruledOutBy": {
+        "door-part-way": "yes",
+        "los-speedup": "no",
+        "hunt-ended-hiding": "yes"
+      }
     }
   ]
 }
