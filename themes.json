@@ -1,6 +1,428 @@
 {
   "schemaVersion": 1,
   "themes": {
+    "orange": {
+      "name": "Orange",
+      "group": "standard",
+      "colors": {
+        "accent": "#FF8A3D",
+        "background": "#15110E",
+        "panel": "#211B17",
+        "border": "#352B24",
+        "text": "#FFF4EA",
+        "textDim": "#ABA39B"
+      },
+      "gradients": {
+        "panelBackground": [
+          "#FF15110E",
+          "#FF15110E"
+        ]
+      }
+    },
+    "blue": {
+      "name": "Blue",
+      "group": "standard",
+      "colors": {
+        "accent": "#5AB4FF",
+        "background": "#0D1218",
+        "panel": "#161E28",
+        "border": "#263243",
+        "text": "#EEF5FF",
+        "textDim": "#9EA4AD"
+      },
+      "gradients": {
+        "panelBackground": [
+          "#FF0D1218",
+          "#FF0D1218"
+        ]
+      }
+    },
+    "pink": {
+      "name": "Pink",
+      "group": "standard",
+      "colors": {
+        "accent": "#FF6FB5",
+        "background": "#151014",
+        "panel": "#21191F",
+        "border": "#362A33",
+        "text": "#FFF0F7",
+        "textDim": "#ABA0A6"
+      },
+      "gradients": {
+        "panelBackground": [
+          "#FF151014",
+          "#FF151014"
+        ]
+      }
+    },
+    "pride": {
+      "name": "Pride",
+      "group": "pride",
+      "order": 0,
+      "colors": {
+        "accent": "#FFC23D",
+        "stripe": [
+          "#E40303",
+          "#FF8C00",
+          "#FFED00",
+          "#008026",
+          "#004DFF",
+          "#A30ABC"
+        ],
+        "background": "#100F14",
+        "panel": "#1B1A21",
+        "border": "#302D3A",
+        "text": "#EEEAF5",
+        "textDim": "#ADA8B8"
+      },
+      "gradients": {
+        "windowBackground": [
+          "#F2241008",
+          "#F20F0E14",
+          "#F21A0B24"
+        ],
+        "panelBackground": [
+          "#FF28110A",
+          "#FF0E0D12",
+          "#FF1C0B28"
+        ],
+        "accentFill": [
+          "#FFFF5A36",
+          "#FFFF8C00",
+          "#FFFFED00",
+          "#FF2ECC71",
+          "#FF4D8BFF",
+          "#FFA34FD6"
+        ],
+        "outline": [
+          "#FFE40303",
+          "#FFFF8C00",
+          "#FFFFED00",
+          "#FF008026",
+          "#FF004DFF",
+          "#FFA30ABC"
+        ],
+        "divider": [
+          "#00E40303",
+          "#99FF8C00",
+          "#99FFED00",
+          "#99008026",
+          "#99004DFF",
+          "#00A30ABC"
+        ],
+        "headline": [
+          "#FFFF8C00",
+          "#FFFFED00",
+          "#FF4D8BFF"
+        ]
+      }
+    },
+    "trans": {
+      "name": "Trans",
+      "group": "pride",
+      "colors": {
+        "accent": "#5BCEFA",
+        "stripe": [
+          "#5BCEFA",
+          "#F5A9B8",
+          "#FFFFFF",
+          "#F5A9B8",
+          "#5BCEFA"
+        ],
+        "background": "#0F1116",
+        "panel": "#1A1C23",
+        "border": "#2E3240",
+        "text": "#EEF3F8",
+        "textDim": "#A9B3C2"
+      },
+      "gradients": {
+        "windowBackground": [
+          "#F20B1820",
+          "#F2110F15",
+          "#F222121A"
+        ],
+        "panelBackground": [
+          "#FF0C1A24",
+          "#FF0F0E13",
+          "#FF26131D"
+        ],
+        "accentFill": [
+          "#FF5BCEFA",
+          "#FFF5A9B8"
+        ],
+        "outline": [
+          "#FF5BCEFA",
+          "#FFF5A9B8",
+          "#FFFFFFFF",
+          "#FFF5A9B8",
+          "#FF5BCEFA"
+        ],
+        "divider": [
+          "#005BCEFA",
+          "#99F5A9B8",
+          "#99FFFFFF",
+          "#99F5A9B8",
+          "#005BCEFA"
+        ],
+        "headline": [
+          "#FF5BCEFA",
+          "#FFF5A9B8"
+        ]
+      }
+    },
+    "bi": {
+      "name": "Bi",
+      "group": "pride",
+      "colors": {
+        "accent": "#E8559E",
+        "stripe": [
+          "#D60270",
+          "#D60270",
+          "#9B4F96",
+          "#004FED",
+          "#004FED"
+        ],
+        "background": "#110D16",
+        "panel": "#1C1722",
+        "border": "#322A3D",
+        "text": "#F1EAF5",
+        "textDim": "#B0A6BD"
+      },
+      "gradients": {
+        "windowBackground": [
+          "#F222061A",
+          "#F2110C16",
+          "#F206122A"
+        ],
+        "panelBackground": [
+          "#FF26071D",
+          "#FF0F0B14",
+          "#FF07142E"
+        ],
+        "accentFill": [
+          "#FFE8559E",
+          "#FFB06AB0",
+          "#FF4F7DFF"
+        ],
+        "outline": [
+          "#FFD60270",
+          "#FF9B4F96",
+          "#FF004FED"
+        ],
+        "divider": [
+          "#00D60270",
+          "#999B4F96",
+          "#00004FED"
+        ],
+        "headline": [
+          "#FFE8559E",
+          "#FF7C9BFF"
+        ]
+      }
+    },
+    "lesbian": {
+      "name": "Lesbian",
+      "group": "pride",
+      "colors": {
+        "accent": "#E57AB9",
+        "stripe": [
+          "#D52D00",
+          "#FF9A56",
+          "#FFFFFF",
+          "#D362A4",
+          "#A30262"
+        ],
+        "background": "#140B11",
+        "panel": "#21131C",
+        "border": "#3D2234",
+        "text": "#F4E5EE",
+        "textDim": "#BFA4B4"
+      },
+      "gradients": {
+        "windowBackground": [
+          "#F22A1209",
+          "#F2150B11",
+          "#F2260A1C"
+        ],
+        "panelBackground": [
+          "#FF2E140A",
+          "#FF140A10",
+          "#FF2C0B20"
+        ],
+        "accentFill": [
+          "#FFEF7627",
+          "#FFFF9A56",
+          "#FFD362A4"
+        ],
+        "outline": [
+          "#FFD52D00",
+          "#FFFF9A56",
+          "#FFFFFFFF",
+          "#FFD362A4",
+          "#FFA30262"
+        ],
+        "divider": [
+          "#00D52D00",
+          "#99FF9A56",
+          "#99FFFFFF",
+          "#99D362A4",
+          "#00A30262"
+        ],
+        "headline": [
+          "#FFFF9A56",
+          "#FFE57AB9"
+        ]
+      }
+    },
+    "nonbinary": {
+      "name": "Non-Binary",
+      "group": "pride",
+      "colors": {
+        "accent": "#FCF434",
+        "stripe": [
+          "#FCF434",
+          "#FFFFFF",
+          "#9C59D1",
+          "#626262"
+        ],
+        "background": "#121114",
+        "panel": "#1D1C21",
+        "border": "#333038",
+        "text": "#F4F2EA",
+        "textDim": "#B3AFBA"
+      },
+      "gradients": {
+        "windowBackground": [
+          "#F21E1D08",
+          "#F2121014",
+          "#F2170E22"
+        ],
+        "panelBackground": [
+          "#FF201F08",
+          "#FF100F12",
+          "#FF1A0F26"
+        ],
+        "accentFill": [
+          "#FFFCF434",
+          "#FFC49BEA"
+        ],
+        "outline": [
+          "#FFFCF434",
+          "#FFFFFFFF",
+          "#FF9C59D1",
+          "#FF626262"
+        ],
+        "divider": [
+          "#00FCF434",
+          "#99FFFFFF",
+          "#999C59D1",
+          "#00626262"
+        ],
+        "headline": [
+          "#FFFCF434",
+          "#FFB98BE6"
+        ]
+      }
+    },
+    "pan": {
+      "name": "Pan",
+      "group": "pride",
+      "colors": {
+        "accent": "#FF4FA3",
+        "stripe": [
+          "#FF218C",
+          "#FFD800",
+          "#21B1FF"
+        ],
+        "background": "#111114",
+        "panel": "#1C1C21",
+        "border": "#31303A",
+        "text": "#F3F0F4",
+        "textDim": "#B1ADB6"
+      },
+      "gradients": {
+        "windowBackground": [
+          "#F2260818",
+          "#F2121114",
+          "#F2061C26"
+        ],
+        "panelBackground": [
+          "#FF2A091B",
+          "#FF100F12",
+          "#FF061F2A"
+        ],
+        "accentFill": [
+          "#FFFF218C",
+          "#FFFFD800",
+          "#FF21B1FF"
+        ],
+        "outline": [
+          "#FFFF218C",
+          "#FFFFD800",
+          "#FF21B1FF"
+        ],
+        "divider": [
+          "#00FF218C",
+          "#99FFD800",
+          "#0021B1FF"
+        ],
+        "headline": [
+          "#FFFF4FA3",
+          "#FFFFD800",
+          "#FF21B1FF"
+        ]
+      }
+    },
+    "ace": {
+      "name": "Ace",
+      "group": "pride",
+      "colors": {
+        "accent": "#C873D9",
+        "stripe": [
+          "#5F5F5F",
+          "#A3A3A3",
+          "#FFFFFF",
+          "#AB00AB"
+        ],
+        "background": "#0F0F10",
+        "panel": "#1A191B",
+        "border": "#2F2C31",
+        "text": "#F0EEF1",
+        "textDim": "#B0ACB2"
+      },
+      "gradients": {
+        "windowBackground": [
+          "#F20A0A0A",
+          "#F2141114",
+          "#F21F0A1F"
+        ],
+        "panelBackground": [
+          "#FF0A0A0A",
+          "#FF121012",
+          "#FF220B22"
+        ],
+        "accentFill": [
+          "#FFD9D9D9",
+          "#FFC873D9"
+        ],
+        "outline": [
+          "#FF5F5F5F",
+          "#FFA3A3A3",
+          "#FFFFFFFF",
+          "#FFA040A0"
+        ],
+        "divider": [
+          "#005F5F5F",
+          "#99A3A3A3",
+          "#99FFFFFF",
+          "#00AB00AB"
+        ],
+        "headline": [
+          "#FFFFFFFF",
+          "#FFC873D9"
+        ]
+      }
+    },
     "holiday2026": {
       "name": "Holiday 2026",
       "group": "events",
