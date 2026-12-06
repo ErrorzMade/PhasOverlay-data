@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.0",
-  "notes": "Introduced Maps, a new system that lets you view all 17 maps along with all their cursed object locations, power box locations and exit doors.",
+  "version": "1.4.0",
+  "notes": "Introduced themes, a No Evidence mode, improved tap to speed, a redesigned Settings menu and evidence window, an installer and auto-updater, as well as over 50 improvements across PhasOverlay.",
   "url": "https://github.com/ErrorzMade/PhasOverlay/releases/latest"
 }
