@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-30",
-  "title": "Hide And seek: Extreme",
+  "date": "2026-12-07",
+  "title": "Glow In The Dark",
   "friendlyGhost": false,
-  "ghostSpeed": 1.5,
+  "ghostSpeed": 1,
   "evidenceGiven": 3,
   "mapSize": "small",
   "huntDuration": "high"
