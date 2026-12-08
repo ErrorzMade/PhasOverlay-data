@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 6,
-  "generated": "2026-09-29T22:59:21Z",
+  "dataVersion": 7,
+  "generated": "2026-12-08T16:56:57Z",
   "files": [
     {
       "path": "maps.json",
-      "size": 79047,
-      "sha256": "159a4df1903089152783efc8d72be93e5390293b27d89ecef72029ec0111380a"
+      "size": 79044,
+      "sha256": "8de1e7beda980ac833a4a6cfa92f9f223a34a4d292621ca79b5599acb2cd6fe8"
     },
     {
       "path": "Images/MapOverview/edgefieldoverview.jpg",
-      "size": 40603,
-      "sha256": "512fbe4b1d6865ad684f604a0880c1adc27ed8b1fcd8855850f07f78df9aa5cd"
+      "size": 74413,
+      "sha256": "9be642b9ad74bbaff59f8e893ec73adc7a036dc10ae08f85cfde39d25f083ca1"
     },
     {
       "path": "Images/Plans/edgefield-basement.png",
