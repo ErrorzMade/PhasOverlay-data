@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 7,
-  "generated": "2026-12-08T16:56:57Z",
+  "dataVersion": 8,
+  "generated": "2026-12-08T17:04:34Z",
   "files": [
     {
       "path": "maps.json",
       "size": 79044,
-      "sha256": "8de1e7beda980ac833a4a6cfa92f9f223a34a4d292621ca79b5599acb2cd6fe8"
+      "sha256": "b7cf54ebe8390717b1fce1ef63a315cb983d10cce5f698dd2527572a59348b09"
     },
     {
       "path": "Images/MapOverview/edgefieldoverview.jpg",
@@ -20,8 +20,8 @@
     },
     {
       "path": "Images/Cursed/Edgefield/edgefieldsummoningcircle.jpg",
-      "size": 130059,
-      "sha256": "21875ece31f2d7d6856b8c6e23380f14c22b7e9f0e750b1f6f71bd83f0975706"
+      "size": 165591,
+      "sha256": "59c716399ce52e4562ae3f2577e9c4d9e79f26a6fde4fdd1ed1b76a8c46b3839"
     },
     {
       "path": "Images/Plans/edgefield-ground.png",
@@ -30,23 +30,23 @@
     },
     {
       "path": "Images/Cursed/Edgefield/edgefieldmusicbox.jpg",
-      "size": 75805,
-      "sha256": "9f35f0213125eec1d13a0e4601dfbf863329ff086ec15a20344d78bab3c7e1c4"
+      "size": 146307,
+      "sha256": "cafeb3b29d89403e7bc3139660e97099218ef0fc7249502b91638ac9f8539128"
     },
     {
       "path": "Images/Cursed/Edgefield/edgefieldmirror.jpg",
-      "size": 31364,
-      "sha256": "acdbf70a35ee4773665db6e9f080cd6d0ec143019c0f2769d54d0ba5b0b0b605"
+      "size": 184441,
+      "sha256": "b3d5516e9507151cc217108725a3220a9f0e632636fe54b314b6beef9e723bcf"
     },
     {
       "path": "Images/Cursed/Edgefield/edgefieldboard.jpg",
-      "size": 70590,
-      "sha256": "42bdb1628099212ec30f0fde93e856bf3b4f2d0254d47e87b67c9986ecb0509a"
+      "size": 162157,
+      "sha256": "3390d1e402f751d2df084d429916996c2ed71c9251451780d6528ddc107f5150"
     },
     {
       "path": "Images/Cursed/Edgefield/edgefieldtarot.jpg",
-      "size": 42413,
-      "sha256": "12a546f7bbbef8cd6fe20a16b63051b2f9809f7040ff55077a74c0262adcb922"
+      "size": 110890,
+      "sha256": "9f2540b6e0ce1615610de834f6a2055646f1d8b05a407ab10459bf8c978b4d2c"
     },
     {
       "path": "Images/Plans/edgefield-firstfloor.png",
@@ -55,13 +55,13 @@
     },
     {
       "path": "Images/Cursed/Edgefield/edgefieldmonkeypaw.jpg",
-      "size": 124581,
-      "sha256": "314960e660425e3a85aae789982b4c49dc44e47d21d23d90732e54a7b34c2e58"
+      "size": 152431,
+      "sha256": "c489a95c9230ec26948a08870d6cc640f3d1bfd4cd0b32cdf071f3aacb51b103"
     },
     {
       "path": "Images/Cursed/Edgefield/edgefieldvoodoo.jpg",
-      "size": 113944,
-      "sha256": "54cd65262d3bcacad32b9d0218b159f4d868aaca62de1a7df8f49760d3a64f52"
+      "size": 113468,
+      "sha256": "8c75435f1135ece54ad9ebbcff9b5f3a515961bd4d030a0629a11079bf0f8a86"
     },
     {
       "path": "Images/MapOverview/graftonoverview.jpg",
