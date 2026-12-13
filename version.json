@@ -8,7 +8,7 @@
       "version": "1.4.1",
       "date": "2026-12-13",
       "improvements": [
-        "Fixed the Confirm Evidence and Rule Out tutorials asking you to click evidence that just isn't shown when your settings are s et to 0 Evidence.",
+        "Fixed the Confirm Evidence and Rule Out tutorials asking you to click evidence that just isn't shown when your settings are set to 0 Evidence.",
         "Updated the built-in map data to include the new Edgefield rework content",
         "Fixed a strange issue that caused the Maps window to appear blurry"
       ]
