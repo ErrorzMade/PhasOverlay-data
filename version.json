@@ -1,6 +1,17 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.0",
+  "version": "1.4.1",
   "notes": "Introduced themes, a No Evidence mode, improved tap to speed, a redesigned Settings menu and evidence window, an installer and auto-updater, as well as over 50 improvements across PhasOverlay.",
-  "url": "https://github.com/ErrorzMade/PhasOverlay/releases/latest"
+  "url": "https://github.com/ErrorzMade/PhasOverlay/releases/latest",
+  "releases": [
+    {
+      "version": "1.4.1",
+      "date": "2026-12-13",
+      "improvements": [
+        "Fixed the Confirm Evidence and Rule Out tutorials asking you to click evidence that just isn't shown when your settings are s et to 0 Evidence.",
+        "Updated the built-in map data to include the new Edgefield rework content",
+        "Fixed a strange issue that caused the Maps window to appear blurry"
+      ]
+    }
+  ]
 }
