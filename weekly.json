@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-07",
-  "title": "Glow In The Dark",
+  "date": "2026-12-14",
+  "title": "Deja Vu",
   "friendlyGhost": false,
-  "ghostSpeed": 1,
+  "ghostSpeed": 0.75,
   "evidenceGiven": 3,
   "mapSize": "small",
   "huntDuration": "high"
