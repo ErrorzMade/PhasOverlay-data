@@ -1,7 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-19",
   "checks": [
+    {
+      "id": "ghost-female",
+      "group": "Set Up",
+      "question": "Is the ghost female?"
+    },
     {
       "id": "salt-stepped",
       "group": "Set Up",
@@ -11,11 +16,6 @@
       "id": "fire-lit",
       "group": "Set Up",
       "question": "Did it light a fire?"
-    },
-    {
-      "id": "ghost-female",
-      "group": "Watch For",
-      "question": "Is the ghost female?"
     },
     {
       "id": "light-on",
@@ -1192,7 +1192,7 @@
         "normal",
         "late"
       ],
-      "tell": "TELLS\n• Only ghost that can close or interact with an exit door outside of a hunt/event.\n• Incensing the ghost will trap the ghost in its room for the duration of the incense effect (90s).\n\nBEHAVIORS\n• Must fully open / shut a door when doing door interactions (outside of a hunt).\n• Cannot give DOTS evidence while under the effects of an incense.\r\n• Interactions with doors are faster than other ghosts\n\nABILITIES\n• Can shut a door and drop sanity of nearby players by 15%.",
+      "tell": "TELLS\n• Only ghost that can close or interact with an exit door outside of a hunt/event.\n• Incensing the ghost will trap the ghost in its room for the duration of the incense effect (90s).\n\nBEHAVIORS\n• Must fully open / shut a door when doing door interactions (outside of a hunt).\n• Cannot give DOTS evidence while under the effects of an incense.\n• Interactions with doors are faster than other ghosts\n\nABILITIES\n• Can shut a door and drop sanity of nearby players by 15%.",
       "behaviors": [
         {
           "type": "ruleout",
