@@ -3,29 +3,27 @@
 PhasOverlay-data
 Copyright (C) 2026 ErrorzMade
 
-`ghosts.json`, `weekly.json`, `version.json` and `themes.json` are free software: you can
-redistribute them and/or modify them under the terms of the GNU Affero General Public
-License as published by the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
+The data files in this repository (`ghosts.json`, `weekly.json`, `version.json`,
+`themes.json` and the JSON files in `maps/`) are free software: you can redistribute them
+and/or modify them under the terms of the GNU Affero General Public License as published
+by the Free Software Foundation, either version 3 of the License, or (at your option) any
+later version.
 
 They are distributed in the hope that it will be useful, but WITHOUT ANY
 WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
 PARTICULAR PURPOSE. See the [GNU Affero General Public License](LICENSE) for more
 details.
 
-The AGPL does not cover anything in the `maps/` folder. Its contents have their own terms,
-listed below. The app downloads under Releases are covered by the
+The AGPL does not cover the images listed below. Each has its own terms. The app downloads under Releases are covered by the
 [PhasOverlay notice](https://github.com/ErrorzMade/PhasOverlay/blob/main/NOTICE.md).
 
 ---
 
-## Maps: all rights reserved
+## Map floor plans: all rights reserved
 
-- **Map floor plans** in `maps/Images/Plans/`, drawn by hand for PhasOverlay.
-- **Map data** in `maps/maps.json` and `maps/manifest.json`, made for PhasOverlay.
-
-Copyright (C) 2026 ErrorzMade. This covers the drawings and the map data, not Phasmophobia's
-own map layouts, which belong to Kinetic Games.
+The floor plans in `maps/Images/Plans/` are drawn by hand for PhasOverlay. Copyright (C)
+2026 ErrorzMade. This covers the drawings, not Phasmophobia's own map layouts, which belong
+to Kinetic Games.
 
 You may not copy, modify, redistribute or use them in another project without written
 permission.

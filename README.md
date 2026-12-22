@@ -11,4 +11,4 @@ You may not copy, modify, redistribute or use them in another project without wr
 
 
 LICENSE:
-`ghosts.json`, `weekly.json`, `version.json` and `themes.json` are licensed under the [GNU AGPLv3](LICENSE) or later. The map floor plans, map data and solid cursed possession icons aren't covered by that license. All rights reserved. The tinted icons and game photos have their own terms. See [NOTICE.md](NOTICE.md).
+The data files are licensed under the [GNU AGPLv3](LICENSE) or later. The map floor plans and solid cursed possession icons aren't covered by that license. All rights reserved. The tinted icons and game photos have their own terms. See [NOTICE.md](NOTICE.md).
