@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-26",
   "checks": [
     {
       "id": "ghost-female",
@@ -281,7 +281,8 @@
         }
       ],
       "ruledOutBy": {
-        "hunt-ended-hiding": "yes"
+        "hunt-ended-hiding": "yes",
+        "los-speedup": "yes"
       }
     },
     {
